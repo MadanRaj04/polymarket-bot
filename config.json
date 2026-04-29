@@ -1,0 +1,55 @@
+{
+  "_comment": "Configured for $9.41 bankroll \u00e2\u20ac\u201d $1 max risk per trade",
+  "tracking": {
+    "target_wallet": "0xe1d6b51521bd4365769199f392f9818661bd907",
+    "poll_interval_ms": 500,
+    "use_websocket": true,
+    "use_blockchain_mempool": true
+  },
+  "capital": {
+    "total_bankroll_usdc": 9.41,
+    "max_risk_per_trade_pct": 10.6,
+    "max_open_positions": 5,
+    "reserve_pct": 10
+  },
+  "copy_trade": {
+    "copy_ratio": 0.001,
+    "min_trade_size_usdc": 0.5,
+    "max_trade_size_usdc": 1,
+    "skip_if_odds_moved_pct": 3,
+    "min_odds_threshold": 0.05,
+    "max_odds_threshold": 0.95,
+    "max_delay_ms": 2000,
+    "slippage_tolerance_pct": 1.5
+  },
+  "stop_loss": {
+    "enabled": true,
+    "per_position_stop_loss_pct": 50,
+    "trailing_stop_enabled": true,
+    "trailing_stop_pct": 30,
+    "daily_loss_limit_pct": 30,
+    "weekly_loss_limit_pct": 50
+  },
+  "take_profit": {
+    "enabled": true,
+    "per_position_take_profit_pct": 80
+  },
+  "filters": {
+    "min_market_volume_usdc": 5000,
+    "skip_categories": [],
+    "only_categories": [],
+    "skip_if_market_closes_in_minutes": 10,
+    "max_spread_pct": 5
+  },
+  "alerts": {
+    "telegram_enabled": false,
+    "alert_on_trade": true,
+    "alert_on_stop_loss": true,
+    "alert_on_daily_summary": true
+  },
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "log_file": "logs/bot.log"
+  }
+}
